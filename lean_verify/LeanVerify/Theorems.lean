@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms paypos_reentrancy_blocked
+#print axioms paypos_underpaid_rejected
+#print axioms paypos_zero_owner_rejected
+#print axioms paypos_mint_preserves_cap
+#print axioms paypos_mint_conserves_supply_diff
+end LeanVerify
